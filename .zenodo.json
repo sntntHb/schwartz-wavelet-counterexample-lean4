@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Problem 3.6: Schwartz-Class Orthonormal Wavelets Without Compact Frequency Support (arXiv:1905.08230)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Problem 3.6 (Section 3.5) of M. Bownik and Z. Rzeszotnik, Open problems in wavelet theory (arXiv:1905.08230, ARXM-30007).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1905.08230",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
