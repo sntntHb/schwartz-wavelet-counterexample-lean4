@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Problem 3.6: Schwartz-Class Orthonormal Wavelets Without Compact Frequency Support (arXiv:1905.08230)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/schwartz-wavelet-counterexample-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
